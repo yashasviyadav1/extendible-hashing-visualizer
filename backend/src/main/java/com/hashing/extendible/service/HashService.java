@@ -19,12 +19,9 @@ public class HashService {
     public HashService() {
         this.table = new ExtendibleHashing<>(2);
         // dummy entries for display purposes
-        table.insert(4, "New York");
-        table.insert(2, "San Francisco");
-//        table.insert(7, "Chicago");
-//        table.insert(5, "Los Angeles");
-        table.insert(3, "Chandigarh, India");
-//        table.insert(6, "Calcutta, India");
+        table.insert(10001, "New York");
+        table.insert(10002, "San Francisco");
+        table.insert(160017, "Chandigarh, India");
     }
 
     public void insert(Integer key, String value) {
@@ -32,7 +29,7 @@ public class HashService {
     }
 
     public String getValue(Integer key) {
-        if(key == null) {
+        if (key == null) {
             return "Invalid key";
         }
         String value = table.get(key);

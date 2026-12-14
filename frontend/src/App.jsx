@@ -8,7 +8,6 @@ export default function App() {
   const [globalDepth, setGlobalDepth] = useState(0);
   const [directory, setDirectory] = useState([]);
 
-console.log(BASE_BACKEND_URL);
   const fetchData = async () => {
     const res = await fetch(`${BASE_BACKEND_URL}/api/hash/state`);
     const data = await res.json();

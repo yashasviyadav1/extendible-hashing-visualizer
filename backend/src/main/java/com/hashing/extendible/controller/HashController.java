@@ -9,7 +9,6 @@ import java.util.logging.Logger;
 
 @RestController
 @RequestMapping("/api/hash")
-@CrossOrigin(origins = "*")
 public class HashController {
 
     private final HashService hashService;
