@@ -2,7 +2,9 @@
 - Documentation for [<u><b>'Dictionary' Abstract Data Structure</b></u>](https://github.com/yashasviyadav1/dsa-questions/blob/main/Core-Concepts/Dictionaries.md)
 - Single File [<u><b>Plain Java Implementation</b></u>](https://github.com/yashasviyadav1/dsa-questions/blob/main/Core-Concepts/ExtendibleHashingImplementation.java)
 
-![image](https://camo.githubusercontent.com/9b83451d6e50b6317ed46f49f1ffc2d6e9c1027c0e6f7aedbeb8450af3f771e0/68747470733a2f2f6d656469612e6765656b73666f726765656b732e6f72672f77702d636f6e74656e742f75706c6f6164732f32303139303830363136303031352f42617369632d5374727563747572652d6f662d457874656e6469626c652d48617368696e672e706e67)
+![Extendible Hashing diagram on GFG](https://i.ibb.co/tpLLdr1R/image.png)
+# Alternate url: https://media.geeksforgeeks.org/wp-content/uploads/20190806160015/Basic-Structure-of-Extendible-Hashing.png
+
 ## What is Extendible Hashing?
 Extendible hashing is a **dynamic hashing** technique that adjusts its structure as the dataset grows or shrinks, avoiding the performance limitations of **static hashing**.
 
