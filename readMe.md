@@ -3,7 +3,9 @@
 - Single File [<u><b>Plain Java Implementation</b></u>](https://github.com/yashasviyadav1/dsa-questions/blob/main/Core-Concepts/ExtendibleHashingImplementation.java)
 
 ![Extendible Hashing diagram on GFG](https://i.ibb.co/tpLLdr1R/image.png)
-[//]: # ( Alternate url: https://media.geeksforgeeks.org/wp-content/uploads/20190806160015/Basic-Structure-of-Extendible-Hashing.png)
+<!-- 
+Diagram Alternate url: https://media.geeksforgeeks.org/wp-content/uploads/20190806160015/Basic-Structure-of-Extendible-Hashing.png)
+-->
 
 ## What is Extendible Hashing?
 Extendible hashing is a **dynamic hashing** technique that adjusts its structure as the dataset grows or shrinks, avoiding the performance limitations of **static hashing**.
